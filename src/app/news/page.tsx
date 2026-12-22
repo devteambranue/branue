@@ -204,11 +204,7 @@ export default function News() {
                   women confronting cancer
                 </p>
                 <p className="mt-4">
-                  Did you know that a staggering 80% of serious illness payouts
-                  are earmarked for women battling cancer, compared to 60% for
-                  men? Despite these eye-opening figures, a significant number
-                  of women are left exposed, lacking the vital protection needed
-                  in the face of life&apos;s uncertainties.
+                Cancer is one of the most common reasons for serious illness claims, for both women and men. Despite this, many women remain underprotected, without the vital cover they need to face life&apos;s uncertainties.
                   {!showReadMore && (
                     <button
                       onClick={handleReadMoreClick}

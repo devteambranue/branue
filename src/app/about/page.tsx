@@ -135,9 +135,7 @@ export default function About() {
                           Fully Regulated and Insured
                         </h3>
                         <p className="text-white  cormorant-infant text-lg">
-                          Central Bank regulated, Consumer Protection Code,{" "}
-                          <br />
-                          and Professional Insurers Brokers Association
+                          Regulated by the Central Bank of Ireland
                         </p>
                       </div>
                     </div>
@@ -152,13 +150,13 @@ export default function About() {
                           layout="intrinsic"
                           width={64}
                           height={64}
-                          alt="Over 2000 Customers"
+                          alt="Trusted by clients across Ireland"
                           className="rounded-lg"
                         />
                       </span>
                       <div className="feature-content pl-3">
                         <h3 className="text-xl font-semibold text-white">
-                          Over 2000 Customers
+                          Trusted by clients across Ireland
                         </h3>
                         <p className="text-white  cormorant-infant text-lg">
                           Here to be your trusted advisor
@@ -302,15 +300,15 @@ export default function About() {
                 <p className="cormorant-infant text-xl">
                   Fusion Finance is dedicated to providing exceptional customer
                   service and financial solutions tailored to individual needs.
-                  With over 25 years of experience and a commitment to
-                  integrity, we have served over 2000 satisfied customers. Our
+                  With over 50 years' of combined experience between our two partners and a commitment to
+                  integrity, we have served over 2`000 satisfied customers. Our
                   goal is to develop lasting relationships that positively
                   impact our clients lives.
                 </p>
 
                 <div className="flex justify-evenly items-center flex-wrap gap-1 pt-14">
                   <div className="min-h-[300px] max-h-[350px] mt-12 lg:mt-5 border-2 border-[#fe7db0] transition-transform duration-300 hover:translate-y-[-10px] hover:shadow-2xl max-w-xs flex flex-col justify-center items-start p-2 rounded-2xl w-full lg:w-[280px]">
-                    <p className="text-black min-h-[300px] p-6 relative cormorant-infant text-xl bg-white inline-block rounded-2xl">
+                    <p className="text-black min-h-[300px] p-2 relative cormorant-infant text-xl bg-white inline-block rounded-2xl">
                       <span className="bg-[#fe7db0] absolute mr-8 lg:mr-4 -top-10 right-20 inline-block p-2 rounded-full services_icon">
                         <Image
                           src="/info.png"
@@ -322,15 +320,12 @@ export default function About() {
                       <br />
                       <strong className="text-[#fe7db0]">Informed:</strong>
                       <br />
-                      The CERTIFIED FINANCIAL PLANNER™ designation is currently
-                      the highest overall educational qualification that can be
-                      obtained in the sector and this has been achieved by our
-                      consultants.
+                      Gemma holds the CFP® designation, an advanced qualification in financial planning and Marie Davey is only one step away from getting this designation.         
                     </p>
                   </div>
 
                   <div className="min-h-[300px] mt-12 lg:mt-5 border-2 border-[#fe7db0] transition-transform duration-300 hover:translate-y-[-10px] hover:shadow-2xl max-w-xs flex flex-col justify-center items-start p-2 rounded-2xl w-full lg:w-[280px]">
-                    <p className="text-black min-h-[330px] relative cormorant-infant text-xl bg-white inline-block p-2 rounded-2xl">
+                    <p className="text-black min-h-[300px] relative cormorant-infant text-xl bg-white inline-block p-2 rounded-2xl">
                       <span className="bg-[#fe7db0] absolute mr-8 lg:mr-4 -top-10 right-20 inline-block p-2 rounded-full services_icon">
                         <Image
                           src="/focus.png"
@@ -351,7 +346,7 @@ export default function About() {
                   </div>
 
                   <div className="min-h-[300px] mt-12 lg:mt-5 border-2 border-[#fe7db0] transition-transform duration-300 hover:translate-y-[-10px] hover:shadow-2xl max-w-xs flex flex-col justify-center items-start p-2 rounded-2xl w-full lg:w-[280px]">
-                    <p className="text-black min-h-[330px] relative cormorant-infant text-xl bg-white inline-block p-2 rounded-2xl">
+                    <p className="text-black min-h-[300px] relative cormorant-infant text-xl bg-white inline-block p-2 rounded-2xl">
                       <span className="bg-[#fe7db0] absolute mr-8 lg:mr-4 -top-10 right-20 inline-block p-2 rounded-full services_icon">
                         <Image
                           src="/open.png"
@@ -405,11 +400,10 @@ export default function About() {
 
                 <div className="flex-1 ml-6 mt-2 relative">
                   <div
-                    className={` mariaContent transition-all duration-300 ease-in-out ${
-                      showReadMore1
+                    className={` mariaContent transition-all duration-300 ease-in-out ${showReadMore1
                         ? "max-h-full"
                         : "max-h-[350px] h-[340px] overflow-hidden"
-                    }`}
+                      }`}
                   >
                     <h2 className="text-4xl font-bold text-[#fe7db0]">
                       Marie Davey
@@ -424,16 +418,13 @@ export default function About() {
                       Partner Fusion Finance
                     </p>
                     <p className="mb-4 text-white text-xl">
-                      My Journey within the Financial Services was very much
-                      accidental when I meet with New Ireland Assurance they
-                      convinced me that I would be a great fit as a tied agent
-                      with their company and from there my journey began, New
-                      Ireland Assurance was instrumental in guiding me through
-                      my exams in my QFA and RPA as well as giving me the tools
-                      to navigate the world of finance which can be very scary
-                      and complex and at the time very male dominated, it was
-                      from there that I got to really understand the world of
-                      Finance and most importantly people.
+                      My journey within Financial Services was very much accidental. When I first met with New Ireland Assurance, they convinced me that I would be a great fit as a tied agent with their company, and so my journey began.
+
+                      New Ireland Assurance was instrumental in guiding me through my professional qualifications, including my QFA and RPA exams, while also equipping me with the knowledge and tools to navigate the world of finance – an industry that can often seem daunting and complex, and at the time, was very male-dominated.
+
+                      It was through this experience that I developed a deeper understanding of the world of finance and, most importantly, the people behind it.
+
+                      Building on that experience, Marie went on to co-found Fusion Finance, creating an opportunity to give clients greater choice, access to a wider range of providers, and financial solutions that best meet their individual needs.
                     </p>
                   </div>
 
@@ -544,11 +535,10 @@ export default function About() {
 
                 <div className="flex-1 ml-6 mt-2 relative">
                   <div
-                    className={` mariaContent transition-all duration-300 ease-in-out ${
-                      showReadMore1
+                    className={` mariaContent transition-all duration-300 ease-in-out ${showReadMore1
                         ? "max-h-full"
                         : "max-h-[350px] h-[340px] overflow-hidden"
-                    }`}
+                      }`}
                   >
                     <h2 className="text-4xl font-bold text-[#fe7db0]">
                       Gemma Maguire
@@ -638,11 +628,10 @@ export default function About() {
 
                 <div className="flex-1 ml-6 mt-2 relative">
                   <div
-                    className={` mariaContent transition-all duration-300 ease-in-out ${
-                      showReadMore1
+                    className={` mariaContent transition-all duration-300 ease-in-out ${showReadMore1
                         ? "max-h-full"
                         : "max-h-[350px] h-[340px] overflow-hidden"
-                    }`}
+                      }`}
                   >
                     <h2 className="text-4xl font-bold text-[#fe7db0]">
                       Samantha
@@ -657,16 +646,7 @@ export default function About() {
                       Sales Support
                     </p>
                     <p className="mb-4 text-white text-xl">
-                      Samantha joined Fusion Finance early in 2017. She is a
-                      fantastic asset to the business in her efficiency and
-                      follow through of all customer requests. As sales support,
-                      Samantha handles the administration of all business to
-                      ensure an excellent customer experience. Over the last 3
-                      years Samantha has undertaken to complete 6 financial
-                      exams to enable her to become a Qualified Financial
-                      Advisor. This has given Samantha a great understanding of
-                      all aspects of financial advice and is so beneficial in
-                      her office and customer dealings.
+                      Samantha supports our advisers with administration and client service and is Fully QFA. All advice is given by Marie and Gemma.
                     </p>
                   </div>
                 </div>
@@ -692,11 +672,10 @@ export default function About() {
 
                 <div className="flex-1 ml-6 mt-2 relative">
                   <div
-                    className={` mariaContent transition-all duration-300 ease-in-out ${
-                      showReadMore1
+                    className={` mariaContent transition-all duration-300 ease-in-out ${showReadMore1
                         ? "max-h-full"
                         : "max-h-[350px] h-[340px] overflow-hidden"
-                    }`}
+                      }`}
                   >
                     <h2 className="text-4xl font-bold text-[#fe7db0]">
                       Catherine

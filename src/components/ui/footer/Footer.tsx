@@ -6,6 +6,36 @@ import { useContext } from "react";
 import Image from "next/image";
 import Divider from "../Divider/Divider";
 
+const lifeAssuranceProviders = [
+  "Aviva",
+  "Irish Life",
+  "New Ireland",
+  "Royal London",
+  "Zurich Life",
+];
+
+const investmentBondProviders = [
+  "Aviva",
+  "Aviva (Heritage Friends)",
+  "BCP",
+  "BlackBee Investments",
+  "Broker Solutions",
+  "Cantor Fitzgerald Ireland Ltd.",
+  "Investec Europe Limited",
+  "Irish Life",
+  "New Ireland",
+  "Standard Life",
+  "Zurich Life",
+];
+
+function ProviderPill({ label }: { label: string }) {
+  return (
+    <span className="inline-flex items-center rounded-full border border-[#1a584f]/20 bg-white px-3 py-1.5 text-sm sm:text-[15px] text-[#1a584f] shadow-sm">
+      {label}
+    </span>
+  );
+}
+
 export default function Footer() {
   const { result, setResult } = useContext(ResultsContext);
   const imageSize = 50;
@@ -21,11 +51,11 @@ export default function Footer() {
             <div className="container mx-auto text-center">
               <h1 className="text-[#fe7db0] mb-6 text-center text-3xl sm:text-5xl font-bold optima-ttf">
                 <span className="relative inline-block pb-4 after:content-[''] after:absolute after:left-1/2 after:transform after:-translate-x-1/2 after:top-full after:mt-2 after:w-1/2 after:h-1 after:bg-[#5ae9d4]">
-                  Our Valued Partners
+                  Our qualifications and memberships
                 </span>
               </h1>
               <p className="pt-4 pb-10 text-black-700 text-lg sm:text-xl max-w-3xl mx-auto leading-relaxed optima-ttf">
-                Over 2000 Customers
+                Trusted by clients across Ireland
               </p>
             </div>
 
@@ -85,6 +115,40 @@ export default function Footer() {
                 />
               </div>
             </div>
+
+            <div className="w-full max-w-3xl mx-auto mt-6 pt-12 border-t border-gray-300/90 px-4 sm:px-6">
+              <h2 className="text-[#fe7db0] text-2xl sm:text-4xl font-bold optima-ttf text-center mb-10">
+                <span className="relative inline-block pb-4 after:content-[''] after:absolute after:left-1/2 after:-translate-x-1/2 after:top-full after:mt-2 after:w-1/2 after:h-1 after:bg-[#5ae9d4]">
+                  The providers we deal with
+                </span>
+              </h2>
+
+              <div className="rounded-2xl bg-white/90 p-6 sm:p-8 shadow-md border border-gray-200/80 optima-ttf space-y-8 sm:space-y-10">
+                <div className="text-center">
+                  <h3 className="text-lg sm:text-xl font-semibold text-[#1a584f] mb-4">
+                    Life assurance
+                  </h3>
+                  <div className="flex flex-wrap justify-center gap-2 sm:gap-2.5">
+                    {lifeAssuranceProviders.map((provider) => (
+                      <ProviderPill key={provider} label={provider} />
+                    ))}
+                  </div>
+                </div>
+
+                <div className="h-px w-full max-w-xs mx-auto bg-gray-200" aria-hidden />
+
+                <div className="text-center">
+                  <h3 className="text-lg sm:text-xl font-semibold text-[#1a584f] mb-4">
+                    Investment bond providers
+                  </h3>
+                  <div className="flex flex-wrap justify-center gap-2 sm:gap-2.5">
+                    {investmentBondProviders.map((provider) => (
+                      <ProviderPill key={provider} label={provider} />
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -100,7 +164,7 @@ export default function Footer() {
             <div className="mt-4 flex flex-col items-right leading-tight text-center lg:text-right">
               <p className="optima-ttf text-lg">
                 Marie Davey and Gemma Maguire t/a <br />
-                Fusion Finance are regulated by the <br />
+                Fusion Finance is regulated by the <br />
                 Central Bank of Ireland.
               </p>
             </div>
@@ -139,7 +203,7 @@ export default function Footer() {
             <div className="h-[2px] w-[40%] bg-[#f3f4f6] mx-auto lg:mx-0 lg:mr-auto"></div>
             <div className="mt-4 flex flex-col items-left text-center lg:text-left leading-relaxed">
               <Link
-                href="https://fusion-finance.com/pdf/Terms-of-Business-For-Fusion-Finance.pdf"
+                href="https://fusion-finance.com/pdf/Terms-of-Business-For-Fusion-Finance-new.pdf"
                 className="optima-ttf mb-0"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -155,7 +219,7 @@ export default function Footer() {
                 BIS Login
               </Link>
               <Link
-                href="https://fusion-finance.com/pdf/Fusion-Finance-Data-Protection.pdf"
+                href="https://fusion-finance.com/pdf/Fusion-Finance-Client-Privacy-Notice.pdf"
                 className="optima-ttf mb-0"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -163,12 +227,20 @@ export default function Footer() {
                 Privacy Policy
               </Link>
               <Link
-                href="https://fusion-finance.com/pdf/commission-term.pdf"
+                href="https://fusion-finance.com/pdf/commission-terms-new.pdf"
                 className="optima-ttf mb-0"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Commission Terms 2020
+                Commission Summary
+              </Link>
+              <Link
+                href="https://fusion-finance.com/pdf/Fusion-Finance-Complaints-Page.pdf"
+                className="optima-ttf mb-0"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Complaints
               </Link>
             </div>
           </div>
@@ -178,7 +250,7 @@ export default function Footer() {
       {/* Footer Bottom Section */}
       <div className="bg-gray-300 py-8 text-center">
         <div className="optima-ttf text-sm text-gray-600">
-          2025 © Fusion Finance. All Rights Reserved.
+        {new Date().getFullYear()} © Fusion Finance. All Rights Reserved.
         </div>
         <div className="flex justify-center items-center mt-4">
           <a

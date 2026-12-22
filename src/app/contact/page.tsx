@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { toast, ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import bannerImage from "../../../public/Fusion_pics/Fusion-Finance-Web-Ready-37.jpg";
@@ -208,6 +209,17 @@ export default function Contact() {
                         Submit
                       </button>
                     </div>
+                    <p className="mt-4 text-sm text-gray-600 leading-relaxed">
+                      We&apos;ll use your details only to respond to your
+                      enquiry. See our{" "}
+                      <Link
+                        href="/privacy-policy"
+                        className="text-[#1a584f] underline hover:text-green-800"
+                      >
+                        Privacy Notice
+                      </Link>{" "}
+                      for more.
+                    </p>
                   </form>
                 </div>
               </div>
@@ -253,6 +265,6 @@ const interestOptions = [
   "Family Protection",
   "Children's Education",
   "Retirement Planning",
-  "Healthcare Planning",
+  "Serious illness cover",
   "Long Term Investments",
 ];

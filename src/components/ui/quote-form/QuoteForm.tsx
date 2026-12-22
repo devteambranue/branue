@@ -1,4 +1,5 @@
 import { useContext, useRef, useState } from "react";
+import Link from "next/link";
 import fetchQuote from "@/components/hooks/fetchQuote";
 import QuoteResults from "../quote-results/QuoteResults";
 import { ResultsContext } from "@/components/context/cache";
@@ -33,6 +34,7 @@ const QuoteForm = () => {
   const { result, setResult } = useContext(ResultsContext);
   const [showTooltip, setShowTooltip] = useState(false);
   const [loading, setLoading] = useState(false);
+  const [healthConsent, setHealthConsent] = useState(false);
   // Create refs for each input
   const nameRef = useRef<HTMLInputElement>(null);
   const emailRef = useRef<HTMLInputElement>(null);
@@ -47,6 +49,7 @@ const QuoteForm = () => {
   const sicAmountRef = useRef<HTMLInputElement>(null);
   const sicAccelerated = useRef<HTMLInputElement>(null);
   const term = useRef<HTMLInputElement>(null);
+  const healthConsentRef = useRef<HTMLInputElement>(null);
 
   const handleSubmit = (event: any) => {
     event.preventDefault();
@@ -267,6 +270,18 @@ const QuoteForm = () => {
         alert("SIC Amount is required.");
         return;
       }
+    }
+
+    if (!healthConsent) {
+      alert(
+        "You must agree to Fusion Finance using your health information to prepare your quote."
+      );
+      healthConsentRef.current?.scrollIntoView({
+        behavior: "smooth",
+        block: "center",
+      });
+      healthConsentRef.current?.focus();
+      return;
     }
 
     try {
@@ -1045,6 +1060,27 @@ const QuoteForm = () => {
 
             </div>
 
+            <p className="mt-6 text-sm text-gray-600 font-sans leading-relaxed">
+              This quote is an estimate only and is not financial advice.
+              We&apos;ll talk through your needs before recommending any policy.
+            </p>
+
+            <div className="mt-4">
+              <label className="flex items-start gap-3 cursor-pointer font-sans text-sm text-gray-700 leading-relaxed">
+                <input
+                  type="checkbox"
+                  ref={healthConsentRef}
+                  checked={healthConsent}
+                  onChange={(e) => setHealthConsent(e.target.checked)}
+                  className="form-checkbox text-green-900 mt-1 shrink-0"
+                />
+                <span>
+                  I agree to Fusion Finance using my health information,
+                  including smoking status, to prepare my quote.
+                </span>
+              </label>
+            </div>
+
             {/* Submit Button */}
             <div className="mt-6">
               <button
@@ -1056,6 +1092,18 @@ const QuoteForm = () => {
                 Get Quote
               </button>
             </div>
+
+            <p className="mt-4 text-sm text-gray-600 font-sans leading-relaxed">
+              We&apos;ll only use these details to prepare your quote and
+              contact you about it. See our{" "}
+              <Link
+                href="/privacy-policy"
+                className="text-[#075c50] underline hover:text-green-800"
+              >
+                Privacy Notice
+              </Link>{" "}
+              for more.
+            </p>
           </form>
         </div>
       </div>
