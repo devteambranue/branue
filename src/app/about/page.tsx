@@ -300,7 +300,7 @@ export default function About() {
                 <p className="cormorant-infant text-xl">
                   Fusion Finance is dedicated to providing exceptional customer
                   service and financial solutions tailored to individual needs.
-                  With over 50 years' of combined experience between our two partners and a commitment to
+                  With over 50 years&apos; of combined experience between our two partners and a commitment to
                   integrity, we have served over 2`000 satisfied customers. Our
                   goal is to develop lasting relationships that positively
                   impact our clients lives.
